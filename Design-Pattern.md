@@ -1,5 +1,3 @@
-## Design Pattern
-
 Here, I would like to talk a little bit more about the application architecture. 
 
 The code follows a _queued state machine and event-driven producer-consumer design patterns_. It is also called queued message handlers, I suppose.
